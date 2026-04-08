@@ -1,0 +1,5 @@
+{
+  "name": "Dr Pepper: The 23 Flavors Experience",
+  "description": "A high-converting brand experience for Dr Pepper featuring a flavor quiz, store locator, and heritage-focused design.",
+  "requestFramePermissions": ["geolocation"]
+}
